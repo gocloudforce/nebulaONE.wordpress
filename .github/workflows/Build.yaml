@@ -29,7 +29,7 @@ jobs:
     steps:
       - name: Checkout
         id: checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
       - name: Build Production
         id: build
         run: |
@@ -52,7 +52,7 @@ jobs:
       name: production
     steps:
     - name: 'Create or Update Release'
-      uses: actions/github-script@v7
+      uses: actions/github-script@v8
       with:
         script: |
             const fs = require('fs');
